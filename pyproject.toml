@@ -1,6 +1,6 @@
 [build-system]
 build-backend = "setuptools.build_meta"
-requires = ["setuptools>=61.2", "wheel", "setuptools_scm[toml]>=3.4.3",]
+requires = ["setuptools>=61.2", "wheel", "setuptools_scm[toml]>=9.2.2",]
 
 [project]
 name = "charRanges"
